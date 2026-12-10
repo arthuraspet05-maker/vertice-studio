@@ -1,0 +1,72 @@
+[
+    {
+        "empresa": "Vertice Studio",
+        "nome": "Criação de logotipo",
+        "categoria": "Identidade visual",
+        "descricao": "Desenvolvimento de um logotipo exclusivo para a marca.",
+        "preco": 350.0
+    },
+    {
+        "empresa": "Vertice Studio",
+        "nome": "Identidade visual completa",
+        "categoria": "Identidade visual",
+        "descricao": "Criação de logotipo, paleta de cores, tipografia e elementos gráficos.",
+        "preco": 850.0
+    },
+    {
+        "empresa": "Vertice Studio",
+        "nome": "Pacote de posts para redes sociais",
+        "categoria": "Design para redes sociais",
+        "descricao": "Criação de 10 artes personalizadas para publicações.",
+        "preco": 250.0
+    },
+    {
+        "empresa": "Vertice Studio",
+        "nome": "Design de stories",
+        "categoria": "Design para redes sociais",
+        "descricao": "Criação de 5 modelos visuais para stories.",
+        "preco": 120.0
+    },
+    {
+        "empresa": "Vertice Studio",
+        "nome": "Criação de landing page",
+        "categoria": "Design web",
+        "descricao": "Design de uma página digital para apresentar produto ou serviço.",
+        "preco": 700.0
+    },
+    {
+        "empresa": "Vertice Studio",
+        "nome": "Design de site institucional",
+        "categoria": "Design web",
+        "descricao": "Planejamento visual das páginas de um site para uma empresa.",
+        "preco": 1200.0
+    },
+    {
+        "empresa": "Vertice Studio",
+        "nome": "Design de interface para aplicativo",
+        "categoria": "UI/UX",
+        "descricao": "Criação das telas e dos elementos visuais de um aplicativo.",
+        "preco": 950.0
+    },
+    {
+        "empresa": "Vertice Studio",
+        "nome": "Protótipo navegável",
+        "categoria": "UI/UX",
+        "descricao": "Montagem de protótipo interativo para demonstrar a navegação de um projeto.",
+        "preco": 600.0
+    },
+    {
+        "empresa": "Vertice Studio",
+        "nome": "Apresentação profissional",
+        "categoria": "Design gráfico",
+        "descricao": "Criação de uma apresentação visual com até 10 páginas.",
+        "preco": 300.0
+    },
+    {
+        "empresa": "Vertice Studio",
+        "nome": "Manual de identidade da marca",
+        "categoria": "Identidade visual",
+        "descricao": "Documento com orientações para aplicação correta da identidade visual.",
+        "preco": 450.0
+    }
+]
